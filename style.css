@@ -1,0 +1,381 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+body{
+
+    height:100vh;
+
+    font-family:'Segoe UI',Arial,sans-serif;
+
+    background:
+    radial-gradient(circle at 10% 20%,#38bdf8,transparent 35%),
+    radial-gradient(circle at 90% 80%,#a855f7,transparent 35%),
+    #020617;
+
+}
+
+
+
+/* HEADER */
+
+header{
+
+    height:80px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+
+    color:white;
+
+    font-size:30px;
+
+    font-weight:700;
+
+
+    background:rgba(255,255,255,0.12);
+
+    backdrop-filter:blur(20px);
+
+
+    border-bottom:
+    1px solid rgba(255,255,255,.25);
+
+
+    letter-spacing:1px;
+
+}
+
+
+
+
+.container{
+
+    height:calc(100vh - 80px);
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:70px;
+
+}
+
+
+
+
+
+/* GLASS CARD */
+
+.card{
+
+
+    width:380px;
+
+    height:500px;
+
+
+    background:
+
+    rgba(255,255,255,0.16);
+
+
+
+    backdrop-filter:
+
+    blur(25px);
+
+
+
+    border-radius:40px;
+
+
+
+    border:
+
+    1px solid rgba(255,255,255,.25);
+
+
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+
+    box-shadow:
+
+    0 30px 70px rgba(0,0,0,.45);
+
+
+    transition:.3s;
+
+
+}
+
+
+
+.card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+
+
+
+
+.card h1{
+
+    color:white;
+
+    font-size:38px;
+
+    text-align:center;
+
+    margin-bottom:30px;
+
+
+}
+
+
+
+
+
+/* CHOOSE IMAGE BUTTON */
+
+
+.upload{
+
+
+    width:220px;
+
+    height:60px;
+
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+
+
+    color:white;
+
+    font-size:20px;
+
+    font-weight:600;
+
+
+
+    border-radius:50px;
+
+
+
+    cursor:pointer;
+
+
+
+    background:
+
+    linear-gradient(135deg,#06b6d4,#6366f1);
+
+
+
+    box-shadow:
+
+    0 15px 30px rgba(0,0,0,.35);
+
+
+
+    transition:.3s;
+
+
+}
+
+
+
+.upload:hover{
+
+
+    transform:scale(1.08);
+
+
+    box-shadow:
+
+    0 20px 40px #38bdf8;
+
+
+}
+
+
+
+.upload input{
+
+    display:none;
+
+}
+
+
+
+
+
+
+
+#preview{
+
+
+    margin-top:25px;
+
+
+    width:250px;
+
+    height:190px;
+
+
+    object-fit:contain;
+
+
+    border-radius:25px;
+
+
+    display:none;
+
+
+
+    border:
+
+    2px solid rgba(255,255,255,.5);
+
+
+}
+
+
+
+
+
+
+
+
+/* ALL BUTTONS */
+
+
+button{
+
+
+    width:220px;
+
+    height:60px;
+
+
+    margin-top:30px;
+
+
+    border:none;
+
+
+    border-radius:50px;
+
+
+
+    color:white;
+
+
+    font-size:20px;
+
+
+    font-weight:600;
+
+
+    cursor:pointer;
+
+
+
+    background:
+
+    linear-gradient(135deg,#22c55e,#14b8a6);
+
+
+
+    box-shadow:
+
+    0 15px 30px rgba(0,0,0,.4);
+
+
+
+    transition:.3s;
+
+
+}
+
+
+
+button:hover{
+
+
+    transform:scale(1.08);
+
+
+
+    box-shadow:
+
+    0 20px 40px #22c55e;
+
+
+}
+
+
+
+
+
+
+
+#pdfArea{
+
+
+    width:220px;
+
+    height:100px;
+
+
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+
+
+    color:white;
+
+
+    font-size:20px;
+
+
+
+    border-radius:25px;
+
+
+
+    background:
+
+    rgba(255,255,255,.15);
+
+
+
+    backdrop-filter:blur(10px);
+
+
+}
